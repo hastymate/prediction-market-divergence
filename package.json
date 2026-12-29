@@ -21,13 +21,13 @@
     "deploy": "wrangler pages deploy public --project-name=prediction-market-divergence"
   },
   "dependencies": {
-    "hono": "^4.13.27"
+    "hono": "^4.13.28"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20260624.1",
     "@types/ws": "^8.18.1",
     "typescript": "^5.9.3",
     "wrangler": "^4.104.0",
-    "ws": "^8.18.3"
+    "ws": "^8.23.4"
   }
 }
